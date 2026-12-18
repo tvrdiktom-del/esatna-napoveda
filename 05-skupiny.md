@@ -1,8 +1,14 @@
-# Skupina bund na jedné pozici
+# Jak uložit více bund na jednu pozici – e-šatna 227
 
 Pro obsluhu řádkového menu ve standardní zdrojové verzi 227. Tento dialog není součástí srovnávané standardní verze 225. U speciálních sestavení nelze dostupnost určit jen podle čísla 225 v názvu.
 
-## Přijetí skupiny
+## Můžu dát dvě, tři nebo čtyři bundy na stejné místo?
+
+**Ano. Ve verzi 227 lze v řádkovém menu uložit 1 až 4 bundy na jednu volnou pozici, každou s vlastní šatní kartou.** Funkce a následující postup jsou ověřené podle zdrojového kódu 227; fyzická provozní zkouška tohoto návodu nebyla provedena.
+
+Stejnou otázku můžete formulovat jako „víc bund na jednu pozici“, „více bund na jedno místo“, „několik bund na stejnou pozici“ nebo „více lidí na jednom čísle“. V návodu tomu říkáme **skupina bund**. Neznamená to jednu kartu pro všechny bundy ani dodatečné přidávání bund na už obsazenou pozici: tento postup začíná na **volné pozici**.
+
+## Postup: příjem více bund na jednu pozici
 
 1. V řádkovém menu **podržte volnou pozici**. Otevře se dialog **Pozice …**.
 2. Vyberte počet bund: 1 až 4. Pro běžnou jednu bundu lze použít i krátké klepnutí popsané v [příjmu](04-prijem.md).

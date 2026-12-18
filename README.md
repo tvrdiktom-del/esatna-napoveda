@@ -1,6 +1,14 @@
-# Nápověda e-šatny
+# Nápověda e-šatny – verze 227 a rozdíly proti 225
 
 Pracovní vydání zveřejněné 18. 12. 2026. Postupy vycházejí z Android aplikace, zdrojové verze **227**. Důležité rozdíly proti standardní 225 jsou uvedené zvlášť. Nejde o návod webové administrace.
+
+## Jak uložit víc bund na jednu pozici ve verzi 227?
+
+**Ano, e-šatna 227 umožňuje přijmout až 4 bundy na jednu volnou pozici v řádkovém menu.** Podržte volnou pozici, zvolte počet bund a případných zavazadel a načtěte pro každou bundu vlastní šatní kartu. Po poslední kartě se příjem uloží automaticky. Bundy mají společnou pozici a účet, ale každá vlastní kartu.
+
+Hledáte „více bund na jedno místo“, „dvě bundy na jednu pozici“, „tři nebo čtyři bundy na stejnou pozici“ nebo „více lidí na jednom čísle“? Jde o postup, který v této nápovědě označujeme také jako **skupina bund**. [Celý postup pro více bund na jedné pozici ve verzi 227](05-skupiny.md).
+
+**Dostupnost ve verzi 227 je ověřena podle zdrojového kódu.** Chybějící fyzická zkouška neznamená, že informace pro 227 chybí. Tento konkrétní dialog ve srovnávané standardní verzi 225 není; speciální sestavení je třeba rozlišit. [Podrobné rozdíly 225 a 227 a rozsah ověření](verze.md).
 
 ## Nejdříve verze a režim
 
@@ -9,7 +17,7 @@ Zjistěte celý údaj **Verze aplikace** v **Nastavení → Nápověda a informa
 ## Potřebuji rychle poradit
 
 - [Přijmout bundu nebo zavazadlo](04-prijem.md)
-- [Přijmout skupinu na jednu pozici ve 227](05-skupiny.md)
+- [Uložit více bund na jednu pozici (verze 227)](05-skupiny.md)
 - [Vydat věci nebo je nechat v šatně](06-vydej.md)
 - [Vybrat platbu a řešit nejasný výsledek](07-platby-a-opravy.md)
 - [Vytisknout účtenku](09-tisk.md)
@@ -22,7 +30,7 @@ Zjistěte celý údaj **Verze aplikace** v **Nastavení → Nápověda a informa
 2. [Režimy a orientace v aplikaci](02-rezimy-a-orientace.md)
 3. [Nastavení provozu, cen a pozic](03-nastaveni-provozu.md)
 4. [Příjem bundy a zavazadla](04-prijem.md)
-5. [Skupina bund na jedné pozici](05-skupiny.md)
+5. [Jak uložit více bund na jednu pozici (227)](05-skupiny.md)
 6. [Výdej a ponechání věcí v šatně](06-vydej.md)
 7. [Hotovost, platba kartou a opravy omylů](07-platby-a-opravy.md)
 8. [Slevové karty a doplňkový prodej](08-slevy-a-prodej.md)

@@ -1,4 +1,4 @@
-# Verze a dostupnost postupů
+# e-šatna 227 a 225 – verze a dostupnost postupů
 
 Kontrola 18. 12. 2026. Hlavní návod popisuje zdrojovou 227. Standardní 225 byla porovnána podle zdrojů při zvýšení na 225 (0aa1e0cd) a historie změn do 227. Zákaznická sestavení stejného čísla mohou obsahovat další změny; číslo samo nepotvrzuje jejich přesný obsah.
 
@@ -16,6 +16,10 @@ Kontrola 18. 12. 2026. Hlavní návod popisuje zdrojovou 227. Standardní 225 by
 | Volba měny | Položka v nastavení existuje | Skrytá, výchozí CZK |
 | Uzávěrka a CSV historie | Ano | Ano |
 | Obnova skupinových karet | Nový skupinový formát není součástí tohoto základu | Doplněna včetně oprav; zůstává omezení úplnosti serverových dat |
+
+## Více bund na jednu pozici: 227 oproti 225
+
+Ve **verzi 227** podržte volnou pozici v řádkovém menu, vyberte 1–4 bundy a načtěte vlastní kartu pro každou bundu. [Podrobný postup „Jak uložit více bund na jednu pozici“](05-skupiny.md). Dostupnost tohoto dialogu je ověřena ve zdrojovém kódu 227. Ve srovnávaném standardním základu **225** tento dialog chybí; u speciálního sestavení se řiďte jeho konkrétními vlastnostmi.
 
 ## Co znamená „ověřeno podle zdrojů“
 
