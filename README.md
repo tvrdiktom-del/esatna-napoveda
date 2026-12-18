@@ -1,22 +1,45 @@
 # Nápověda e-šatny
 
-Veřejná knihovna návodů k obsluze e-šatny.
+Pracovní vydání zveřejněné 18. 12. 2026. Postupy vycházejí z Android aplikace, zdrojové verze **227**. Důležité rozdíly proti standardní 225 jsou uvedené zvlášť. Nejde o návod webové administrace.
 
-## Stav knihovny
+## Nejdříve verze a režim
 
-Repozitář byl založen 18. prosince 2026. Ověřené návody budou postupně doplněny; zatím zde nejsou zveřejněné provozní postupy.
+Zjistěte celý údaj **Verze aplikace** v **Nastavení → Nápověda a informace**, a zvolené menu; u speciální varianty doplňte i její označení z Androidu nebo dodané instalace. Poté použijte odpovídající kapitolu. Pro speciální sestavení neplatí automaticky všechny postupy standardní verze.
 
-## Připravovaná témata
+## Potřebuji rychle poradit
 
-- Příjem a výdej oděvů
-- Platby
-- Uzávěrky
-- Tisk a řešení problémů
+- [Přijmout bundu nebo zavazadlo](04-prijem.md)
+- [Přijmout skupinu na jednu pozici ve 227](05-skupiny.md)
+- [Vydat věci nebo je nechat v šatně](06-vydej.md)
+- [Vybrat platbu a řešit nejasný výsledek](07-platby-a-opravy.md)
+- [Vytisknout účtenku](09-tisk.md)
+- [Udělat uzávěrku nebo otevřít historii](10-uzaverka-a-historie.md)
+- [Vyřešit chybu](14-reseni-potizi.md)
 
-U každého návodu bude uvedeno, pro jakou verzi aplikace a případně zařízení platí.
+## Všechny kapitoly
 
-## Použití jako zdroje nápovědy
+1. [Začínáme a zjištění verze](01-zaciname.md)
+2. [Režimy a orientace v aplikaci](02-rezimy-a-orientace.md)
+3. [Nastavení provozu, cen a pozic](03-nastaveni-provozu.md)
+4. [Příjem bundy a zavazadla](04-prijem.md)
+5. [Skupina bund na jedné pozici](05-skupiny.md)
+6. [Výdej a ponechání věcí v šatně](06-vydej.md)
+7. [Hotovost, platba kartou a opravy omylů](07-platby-a-opravy.md)
+8. [Slevové karty a doplňkový prodej](08-slevy-a-prodej.md)
+9. [Tisk účtenky, připojení a chyby tiskárny](09-tisk.md)
+10. [Uzávěrka, historie a export CSV](10-uzaverka-a-historie.md)
+11. [Propojení zařízení a online data](11-propojeni-a-online-data.md)
+12. [Zálohy a nouzový výdej z online dat](12-zalohy-a-obnova.md)
+13. [Zjištění a instalace aktualizace](13-aktualizace.md)
+14. [Řešení potíží a údaje pro podporu](14-reseni-potizi.md)
+15. [Evidence tržeb – technická orientace](15-evidence-trzeb.md)
 
-Adresa knihovny: https://github.com/tvrdiktom-del/esatna-napoveda
+Doplňky: [Rozdíly verzí](verze.md) · [Rozsah ověření a otevřené body](overeni.md)
 
-Při odpovídání vycházejte pouze ze zveřejněných návodů a ověřte shodu verze aplikace. Pokud zde postup chybí, uveďte to a nevymýšlejte kroky obsluhy.
+## Jak byly postupy ověřeny
+
+Názvy ovládacích prvků a logika byly kontrolovány proti českým textům, obrazovkám a zdrojovému kódu aplikace. Návod nebyl v této etapě celý ověřen na fyzickém terminálu. Neověřený tisk, skutečné platby, serverová obnova a specifické provozní situace jsou označené v příslušných kapitolách. Potvrzení distribuce 227 není podmínkou vytvoření návodu; rozhoduje skutečná zákazníkova verze.
+
+## Použití při odpovídání zákazníkům
+
+Nejdříve zjistěte verzi, menu a případnou speciální variantu. Popište jen kroky pro tento režim. Je-li potřebná funkce nebo její dostupnost neověřená, řekněte to a odkažte na podporu. Nepřisuzujte zákazníkovi skupinový dialog 227 jen proto, že uvádí 225. Nevymýšlejte tlačítka pro storno, refundaci či libovolný částečný výdej. U nejasné platby nebo výdeje nejprve ověřte výsledek před další operací.
