@@ -8,7 +8,7 @@ Po přijetí věcí zkontrolujte celkovou cenu, uplatněte případnou slevu a v
 
 ## Platba kartou
 
-Předpoklad: správce má na zařízení zprovozněnou platební aplikaci a v **Nastavení → Systém** vybraný odpovídající poskytovatel. Volí se GP tom, KB Tap on Mobile, nebo žádný; nejsou to dva souběžné poskytovatelé pro jeden účet.
+Platby kartou v e-šatně fungují přes **Global Payments (GP tom)**. Předpoklad: správce má na zařízení zprovozněnou platební aplikaci **GP tom** a v **Nastavení → Systém** vybraného poskytovatele **GP tom**.
 
 1. Dokončete příjem či prodej a případnou slevu. Ověřte celkovou částku.
 2. Stiskněte dlaždici platby kartou pro právě dokončený účet.

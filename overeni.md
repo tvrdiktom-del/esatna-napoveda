@@ -14,7 +14,7 @@ Stav 18. 12. 2026: sepsáno 15 kapitol, rozcestník a přehled verzí. Jde o dok
 |---|---|---|
 | Reálný terminál a čtečka | Viditelnost a ovládání na konkrétním modelu včetně kamery a hlasu | Neprovedeno |
 | Skupina 3 bund a 2 zavazadel | Postupný výdej, výběr zavazadel, uvolnění pozice | Logika zkontrolována, fyzická zkouška neprovedena |
-| Platby GP tom / KB | Úspěch, zamítnutí, zrušení a návrat na konkrétním zařízení | Integrace přečtena, skutečné transakce neprovedeny |
+| Platby Global Payments (GP tom) | Úspěch, zamítnutí, zrušení a návrat na konkrétním zařízení | Integrace přečtena, skutečné transakce neprovedeny |
 | Tisk 227 | Čitelnost a stav při papíru, krytu, opakování tisku | Zdrojově ověřeno, tisk neproveden |
 | LAN 227 ↔ 227 | Výdej, skupiny, ztracená odpověď a uvolnění pozice | Protokol ověřen, síťová zkouška neprovedena |
 | Uzávěrka se zbývajícími věcmi | Dopad na evidenci a následný výdej | Důsledky v kódu popsány; nepovažovat za ověřený provozní postup |
