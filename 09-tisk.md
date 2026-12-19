@@ -1,6 +1,6 @@
 # Tisk účtenky, připojení a chyby tiskárny
 
-Pro obsluhu a správce. Ověřeno podle zdrojového toku 227. Podpora vestavěné tiskárny NB80 a její stavový panel jsou změny proti srovnávané standardní 225. Fyzický tisk 227 je nutné ověřit na používaném zařízení.
+Pro obsluhu a správce. Ověřeno podle zdrojového toku 227. Fyzický tisk 227 je nutné ověřit na používaném zařízení.
 
 ## Nastavení dokladů
 

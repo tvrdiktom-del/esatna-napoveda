@@ -1,6 +1,6 @@
 # Výdej a ponechání věcí v šatně
 
-Pro obsluhu samostatného zařízení i LAN výdeje. Běžný výdej více karet je ve srovnávaných zdrojích 225 i 227; práce se skupinovými zavazadly zde popisuje 227.
+Pro obsluhu samostatného zařízení i LAN výdeje. Postupy jsou ověřené podle zdrojové verze 227.
 
 ## Běžný výdej
 

@@ -1,6 +1,6 @@
 # Jak uložit více bund na jednu pozici – e-šatna 227
 
-Pro obsluhu řádkového menu ve standardní zdrojové verzi 227. Tento dialog není součástí srovnávané standardní verze 225. U speciálních sestavení nelze dostupnost určit jen podle čísla 225 v názvu.
+Pro obsluhu řádkového menu ve standardní zdrojové verzi 227. U speciálních sestavení ověřte dostupnost podle konkrétního sestavení.
 
 ## Můžu dát dvě, tři nebo čtyři bundy na stejné místo?
 

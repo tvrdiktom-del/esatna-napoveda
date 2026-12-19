@@ -6,7 +6,6 @@ Stav 18. 12. 2026: sepsáno 15 kapitol, rozcestník a přehled verzí. Jde o dok
 
 - Kontrola pojmenování podle českých textů a skutečného zapojení obrazovek 227.
 - Kontrola příjmu, skupinového dialogu, výdeje, platebních výsledků, tisku, uzávěrky, historie a importu.
-- Cílené srovnání standardní 225 a 227; oddělení speciálních sestavení.
 - Kontrola místních odkazů a obsahu balíčku. Soukromý zdrojový kód, databáze a přístupové údaje nejsou součástí nápovědy.
 
 ## Provozní ověření, která zůstávají otevřená

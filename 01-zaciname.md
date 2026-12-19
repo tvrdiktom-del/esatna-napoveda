@@ -1,6 +1,6 @@
 # Začínáme a zjištění verze
 
-Pro obsluhu a správce Android aplikace. Postup zkontrolován podle zdrojů 227; základní přihlášení a údaj o verzi také podle 225.
+Pro obsluhu a správce Android aplikace. Postup zkontrolován podle zdrojů 227.
 
 ## Jak zjistit správný návod
 
@@ -9,7 +9,7 @@ Pro obsluhu a správce Android aplikace. Postup zkontrolován podle zdrojů 227;
 3. V **Nastavení → Systém** zjistěte zvolené hlavní menu a stav **Rychlé odbavení**.
 4. Při řešení potíží uveďte také model zařízení a zda pracuje samostatně, jako hlavní zařízení LAN, nebo jako připojené výdejní zařízení.
 
-Číslo speciální verze nelze přímo porovnávat s číslem běžné verze. Například označení 225-HANDY-NB80-264 neznamená totéž co standardní vydání 264. Přehled ověřených rozdílů je v [tabulce verzí](verze.md).
+Číslo speciální verze nelze přímo porovnávat s číslem běžné verze. Řiďte se úplným označením sestavení a [platností návodů](verze.md).
 
 ## První přihlášení
 

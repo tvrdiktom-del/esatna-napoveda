@@ -1,6 +1,6 @@
 # Uzávěrka, historie a export CSV
 
-Pro odpovědnou obsluhu. Potvrzovací tok a účinky ověřeny ve zdrojích 227; základní uzavření období a historie také ve 225. Chování s nevyzvednutými věcmi nebylo fyzicky odzkoušeno.
+Pro odpovědnou obsluhu. Potvrzovací tok a účinky ověřeny ve zdrojích 227. Chování s nevyzvednutými věcmi nebylo fyzicky odzkoušeno.
 
 ## Před uzávěrkou
 

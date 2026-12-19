@@ -1,6 +1,6 @@
 # Příjem bundy a zavazadla
 
-Pro obsluhu hlavního a řádkového menu. Tok příjmu zkontrolován podle zdrojů 227, základní pořadí položka → karta také podle 225. Pro zvláštní sestavení použijte jeho samostatně ověřený návod.
+Pro obsluhu hlavního a řádkového menu. Tok příjmu zkontrolován podle zdrojů 227. Pro zvláštní sestavení použijte jeho samostatně ověřený návod.
 
 ## Než začnete
 

@@ -1,6 +1,6 @@
 # Režimy a orientace v aplikaci
 
-Pro obsluhu a správce. Ověřeno ve zdrojích 227; rozdíly proti 225 uvádí [tabulka verzí](verze.md).
+Pro obsluhu a správce. Ověřeno ve zdrojích 227.
 
 ## Kterou obrazovku používáte
 

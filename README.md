@@ -1,6 +1,6 @@
-# Nápověda e-šatny – verze 227 a rozdíly proti 225
+# Nápověda e-šatny
 
-Pracovní vydání zveřejněné 18. 12. 2026. Postupy vycházejí z Android aplikace, zdrojové verze **227**. Důležité rozdíly proti standardní 225 jsou uvedené zvlášť. Nejde o návod webové administrace.
+Pracovní vydání zveřejněné 18. 12. 2026. Postupy vycházejí z Android aplikace, zdrojové verze **227**. Nejde o návod webové administrace.
 
 ## Jak uložit víc bund na jednu pozici ve verzi 227?
 
@@ -8,7 +8,7 @@ Pracovní vydání zveřejněné 18. 12. 2026. Postupy vycházejí z Android apl
 
 Hledáte „více bund na jedno místo“, „dvě bundy na jednu pozici“, „tři nebo čtyři bundy na stejnou pozici“ nebo „více lidí na jednom čísle“? Jde o postup, který v této nápovědě označujeme také jako **skupina bund**. [Celý postup pro více bund na jedné pozici ve verzi 227](05-skupiny.md).
 
-**Dostupnost ve verzi 227 je ověřena podle zdrojového kódu.** Chybějící fyzická zkouška neznamená, že informace pro 227 chybí. Tento konkrétní dialog ve srovnávané standardní verzi 225 není; speciální sestavení je třeba rozlišit. [Podrobné rozdíly 225 a 227 a rozsah ověření](verze.md).
+**Dostupnost ve verzi 227 je ověřena podle zdrojového kódu.** Chybějící fyzická zkouška neznamená, že informace pro 227 chybí. [Rozsah ověření](overeni.md).
 
 ## Nejdříve verze a režim
 
@@ -42,7 +42,7 @@ Zjistěte celý údaj **Verze aplikace** v **Nastavení → Nápověda a informa
 14. [Řešení potíží a údaje pro podporu](14-reseni-potizi.md)
 15. [Evidence tržeb – technická orientace](15-evidence-trzeb.md)
 
-Doplňky: [Rozdíly verzí](verze.md) · [Rozsah ověření a otevřené body](overeni.md)
+Doplňky: [Platnost návodů](verze.md) · [Rozsah ověření a otevřené body](overeni.md)
 
 ## Jak byly postupy ověřeny
 
@@ -50,4 +50,4 @@ Názvy ovládacích prvků a logika byly kontrolovány proti českým textům, o
 
 ## Použití při odpovídání zákazníkům
 
-Nejdříve zjistěte verzi, menu a případnou speciální variantu. Popište jen kroky pro tento režim. Je-li potřebná funkce nebo její dostupnost neověřená, řekněte to a odkažte na podporu. Nepřisuzujte zákazníkovi skupinový dialog 227 jen proto, že uvádí 225. Nevymýšlejte tlačítka pro storno, refundaci či libovolný částečný výdej. U nejasné platby nebo výdeje nejprve ověřte výsledek před další operací.
+Nejdříve zjistěte verzi, menu a případnou speciální variantu. Popište jen kroky pro tento režim. Je-li potřebná funkce nebo její dostupnost neověřená, řekněte to a odkažte na podporu. Dostupnost funkcí ověřte pro konkrétní sestavení zákazníka. Nevymýšlejte tlačítka pro storno, refundaci či libovolný částečný výdej. U nejasné platby nebo výdeje nejprve ověřte výsledek před další operací.

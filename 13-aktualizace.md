@@ -21,6 +21,6 @@ Hlášení **Aplikace je aktuální** se vztahuje k aktualizaci nabízené tomut
 - **Oprávnění pro instalaci z neznámých zdrojů nebylo uděleno:** správce zkontroluje příslušné oprávnění Androidu.
 - **Tuto aktualizaci nelze na zařízení nainstalovat:** kontaktujte podporu; neřešte problém odinstalováním živé aplikace, protože tím můžete přijít o místní evidenci.
 
-Související: [rozdíly verzí](verze.md), [propojení](11-propojeni-a-online-data.md).
+Související: [platnost návodů](verze.md), [propojení](11-propojeni-a-online-data.md).
 
 [Zpět na rozcestník](README.md)

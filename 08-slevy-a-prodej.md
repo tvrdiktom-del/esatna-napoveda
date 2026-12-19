@@ -1,6 +1,6 @@
 # Slevové karty a doplňkový prodej
 
-Pro správce cen a obsluhu. Ověřeno staticky podle 227; základní obrazovky kategorií a prodeje také srovnány s 225.
+Pro správce cen a obsluhu. Ověřeno staticky podle 227.
 
 ## Vytvoření slevové kategorie
 

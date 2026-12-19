@@ -1,6 +1,6 @@
 # Propojení zařízení a online data
 
-Pro správce a obsluhu LAN výdeje. Podle zdrojové verze 227; srovnávaná 225 používá jinou verzi LAN protokolu. Skutečná síť provozovny nebyla při přípravě návodu zkoušena.
+Pro správce a obsluhu LAN výdeje. Podle zdrojové verze 227. Skutečná síť provozovny nebyla při přípravě návodu zkoušena.
 
 ## Místní propojení LAN
 
@@ -15,9 +15,9 @@ Hlavní zařízení drží evidenci a provádí zápisy výdeje. Připojené za�
 
 Samotná ikona připojení k Wi-Fi nedokládá, že se terminály navzájem vidí. Adresa hlavního terminálu se může po změně sítě změnit.
 
-## Kompatibilita 225 a 227
+## Kompatibilita zařízení
 
-Srovnávaná standardní 225 používá protokol 1, zatímco 227 používá protokol 2 pro skupinové údaje. Ve 227 se při odlišné verzi protokolu vrací nekompatibilita. Pro propojení těchto zařízení proto nepočítejte s libovolnou kombinací verzí; správce musí sjednotit kompatibilní sestavení na obou koncích.
+Zařízení musí používat kompatibilní sestavení a stejnou verzi LAN protokolu. Při nesouladu aplikace spojení odmítne; správce musí sjednotit kompatibilní sestavení na obou koncích.
 
 Při nekompatibilitě nepomůže jen opakované připojování. Při nedostupnosti naopak nejprve zkontrolujte hlavní zařízení, síť, IP adresu a port.
 

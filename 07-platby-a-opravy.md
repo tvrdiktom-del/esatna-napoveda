@@ -1,6 +1,6 @@
 # Hotovost, platba kartou a opravy omylů
 
-Pro obsluhu a správce. Kontrolováno podle platebního toku 227; přepínání poskytovatelů GP tom a KB Tap on Mobile je také ve srovnávané 225. Skutečná platba na terminálu nebyla při přípravě návodu provedena.
+Pro obsluhu a správce. Kontrolováno podle platebního toku 227. Skutečná platba na terminálu nebyla při přípravě návodu provedena.
 
 ## Hotovost
 
